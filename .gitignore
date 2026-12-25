@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.idea/
+.vscode/
+
+artifacts/model/
+artifacts/metrics.json
+artifacts/feature_importance.json
+data/output/
+data/checkpoints/
+data/raw/cdr.parquet
+
